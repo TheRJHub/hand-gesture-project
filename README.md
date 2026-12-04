@@ -18,4 +18,11 @@ Perfect for beginners to learn **computer vision** and **hand tracking** in Pyth
 ## ⚙️ Requirements
 
 - **OpenCV-Python** – for webcam video, drawing shapes, and showing frames  
-- **MediaPipe** – for hand detection and landmarks  
+- **MediaPipe** – for hand detection and landmarks
+
+Install them and run:
+
+```bash
+pip install -r requirements.txt
+python hand_detection.py
+```  
